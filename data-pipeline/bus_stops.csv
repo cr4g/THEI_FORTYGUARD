@@ -1,0 +1,4 @@
+stop_id,stop_name,latitude,longitude,shade_status,neighborhood_risk_level
+BS01,,,,unshaded,
+BS02,,,,unshaded,
+BS03,,,,shaded,
