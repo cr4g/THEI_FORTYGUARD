@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #fafaf9;
+  --bg-card: #ffffff;
+  --line: #e7e2da;
+  --clay: #e2673b;
+  --clay-dim: #fce4d9;
+  --gold: #e3a73e;
+  --gold-dim: #fbeed1;
+  --teal: #4fa98c;
+  --teal-dim: #dcf0e8;
+  --text: #171310;
+  --text-mute: #6b6259;
+  --text-faint: #9c9188;
+}
+
+.dark {
+  --bg: #171310;
+  --bg-card: #211a15;
+  --line: #3a3128;
+  --clay: #e2673b;
+  --clay-dim: #7a3d28;
+  --gold: #e3a73e;
+  --gold-dim: #4a3a1a;
+  --teal: #4fa98c;
+  --teal-dim: #2d5348;
+  --text: #f2ede6;
+  --text-mute: #9c9188;
+  --text-faint: #6b6259;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
