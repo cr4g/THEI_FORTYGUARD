@@ -26,14 +26,13 @@ export default function Home() {
         style={{ borderColor: "var(--line)", background: "color-mix(in srgb, var(--bg) 92%, transparent)" }}
       >
         <div className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div
-              className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm"
-              style={{ background: `linear-gradient(135deg, var(--clay), var(--gold))`, color: "#171310" }}
+                              <div className="flex items-center gap-2">
+            <span
+              className="text-xl font-bold tracking-tight"
+              style={{ color: "var(--clay)" }}
             >
-              T
-            </div>
-            <span className="font-semibold">THEI</span>
+              Transit Heat Equity Index
+            </span>
           </div>
 
           <nav className="hidden sm:flex items-center gap-6">

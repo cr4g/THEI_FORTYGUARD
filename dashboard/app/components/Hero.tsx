@@ -33,7 +33,7 @@ export default function Hero() {
           Help close the heat gap at Phoenix bus stops.
         </h1>
         <p className="mt-4 text-lg max-w-xl text-white/80">
-          Mapping microclimate heat stress across 29 transit stops — and
+          Mapping microclimate heat stress across 29 transit stops and
           showing where shade investment matters most.
         </p>
         <div className="mt-8">
