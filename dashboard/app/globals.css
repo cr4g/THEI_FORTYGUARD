@@ -32,6 +32,10 @@
   --text-faint: #6b6259;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   background: var(--bg);
   color: var(--text);

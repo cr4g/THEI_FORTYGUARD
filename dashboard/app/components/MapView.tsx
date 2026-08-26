@@ -50,10 +50,10 @@ export default function MapView() {
     <div className="w-full">
       <h2 className="text-lg font-semibold mb-1">Bus Stop Heat Map</h2>
       <p className="text-sm text-gray-500 mb-4">
-        29 Phoenix bus stops, colored by wet-bulb temperature — red runs
+        29 Phoenix bus stops, colored by wet-bulb temperature. Red runs
         hottest, green runs coolest in our sample.
       </p>
-      <div className="rounded-lg overflow-hidden border border-zinc-200 dark:border-zinc-800">
+            <div className="rounded-lg overflow-hidden border border-zinc-200 dark:border-zinc-800 relative isolate z-0">
         <MapContainer
           center={[avgLat, avgLon]}
           zoom={11}
