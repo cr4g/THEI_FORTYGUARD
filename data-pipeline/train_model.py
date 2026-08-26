@@ -65,5 +65,6 @@ def main():
     print("\nCopy the slope and intercept above into dashboard/app/api/predict/route.ts")
 
 
+
 if __name__ == "__main__":
     main()
